@@ -1,0 +1,23 @@
+{
+  "name": "@bln/envault",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "envault": "./dist/index.js"
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "npm run build --workspace @bln/envault-shared && tsc -p tsconfig.json",
+    "typecheck": "npm run build --workspace @bln/envault-shared && tsc -p tsconfig.json --noEmit",
+    "start": "node dist/index.js",
+    "test": "npm run build && node dist/index.js --help"
+  },
+  "dependencies": {
+    "@bln/envault-shared": "0.1.0",
+    "commander": "^14.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20"
+  }
+}

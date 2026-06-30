@@ -15,10 +15,13 @@
 
 # next.js
 /.next/
+/apps/web/.next/
 /out/
+/apps/web/out/
 
 # production
 /build
+/packages/*/dist/
 
 # misc
 .DS_Store
@@ -39,3 +42,4 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+!apps/web/next-env.d.ts
